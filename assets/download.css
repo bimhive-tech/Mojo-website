@@ -1,0 +1,97 @@
+.dl-grid{display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:clamp(22px,3vw,40px); align-items:start}
+@media (max-width:920px){ .dl-grid{grid-template-columns:1fr} }
+.dl-card{background:#fff; border:1px solid var(--line-2); border-radius:22px; padding:clamp(20px,2.6vw,30px); box-shadow:0 18px 40px rgba(120,70,0,.10)}
+.dl-top{display:flex; gap:16px; align-items:center}
+.dl-top .spr{position:relative; width:92px; height:120px; flex:none; background-image:url(../img/mojo/carry.webp); filter:drop-shadow(0 8px 10px rgba(120,70,0,.2))}
+.dl-top h3{font-family:var(--f-display); font-size:clamp(24px,2.4vw,30px); font-weight:800; letter-spacing:-.02em; margin:0}
+.dl-top p{margin:2px 0 0; color:var(--ink-2)}
+.chips{display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 22px}
+.chips span{font:600 12px/1 var(--f-mono); letter-spacing:.03em; padding:7px 10px; border-radius:999px; background:var(--panel-2); color:var(--ink-2)}
+.chips span.yes{background:#E3F6EC; color:#1F7A52}
+.dl-btn{width:100%; justify-content:center; font-size:17px; padding:18px 22px}
+.dl-btn.off{pointer-events:none; opacity:.55; box-shadow:none}
+.dl-meta{display:flex; flex-wrap:wrap; justify-content:center; gap:4px 8px; margin-top:16px; font-size:13.5px; color:var(--ink-3)}
+.dl-meta span + span::before{content:"·"; margin-right:8px; color:var(--line-2)}
+.dl-meta b{color:var(--ink-2); font-weight:600}
+.smart{margin-top:22px; border:1px solid #F3D9A0; background:#FFFAEB; border-radius:16px; padding:16px}
+.smart h4{margin:0 0 6px; font:700 15px/1.3 var(--f-body); color:var(--ink); display:flex; gap:8px; align-items:center}
+.smart h4 svg{color:var(--accent-ink); flex:none}
+.smart p{margin:0; font-size:14px; color:var(--ink-2); line-height:1.5}
+.shots{margin:0; background:#fff; border:1px solid var(--line-2); border-radius:14px; box-shadow:0 24px 50px rgba(120,70,0,.16), 0 2px 6px rgba(120,70,0,.06); overflow:hidden}
+.shots .bar{display:flex; align-items:center; gap:8px; padding:8px 12px; border-bottom:1px solid var(--line); font:13px/1 "Segoe UI",var(--f-body); color:var(--ink-2)}
+.shots .bar > i{width:16px; height:16px; background:url(../img/mojo/brand.webp) center/contain no-repeat}
+.shots .ctl{margin-left:auto; display:flex; gap:18px; color:var(--ink-3); font-size:12px}
+.shots .view{position:relative; aspect-ratio:840/520; background:#FFF8E1}
+.shots .view img{position:absolute; inset:0; width:100%; height:100%; opacity:0; transition:opacity .45s}
+.shots .view img.on{opacity:1}
+.shot-tabs{display:flex; flex-wrap:wrap; gap:6px; justify-content:center; padding:14px 12px 8px; border-top:1px solid var(--line)}
+.shot-tabs button{appearance:none; border:1px solid var(--line-2); background:#fff; border-radius:999px; padding:7px 12px 7px 7px; font:600 13px/1 var(--f-body); color:var(--ink-2); cursor:pointer; display:flex; gap:7px; align-items:center}
+.shot-tabs button i{font:600 11px/1 var(--f-mono); font-style:normal; width:20px; height:20px; display:grid; place-items:center; border-radius:50%; background:var(--panel-2)}
+.shot-tabs button[aria-selected="true"]{background:var(--gold); border-color:var(--gold-deep); color:var(--ink)}
+.shot-tabs button[aria-selected="true"] i{background:#fff}
+.shots figcaption{text-align:center; font-size:14px; color:var(--ink-2); padding:4px 16px 16px; min-height:2.6em}
+.dl-steps{list-style:none; margin:clamp(26px,3.4vw,40px) 0 0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px}
+.dl-steps li{background:rgba(255,255,255,.75); border:1px solid var(--line); border-radius:16px; padding:16px; display:grid; grid-template-columns:34px minmax(0,1fr); gap:4px 12px; align-items:start}
+.dl-steps i{grid-row:span 2; font-style:normal; width:32px; height:36px; display:grid; place-items:center; background:var(--gold); color:#2A1F14; font:700 13px/1 var(--f-mono); clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.dl-steps b{font-family:var(--f-display); font-size:17px; color:var(--ink)}
+.dl-steps span{font-size:14px; color:var(--ink-2); line-height:1.45}
+@media (max-width:980px){ .dl-steps{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .dl-steps{grid-template-columns:1fr} }
+#download .small a{color:var(--accent-ink)}
+@media (prefers-reduced-motion: reduce){ .acct-menu{animation:none} .shots .view img{transition:none} }
+
+.smart h4 svg{width:18px; height:18px}
+#windows{background:#FFF6DA} #android{background:#ECFAF3} #ios{background:#EEF0FF}
+.plats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
+.plat{display:flex; align-items:center; gap:14px; padding:16px 18px; background:#fff; border:2px solid var(--ink); border-radius:18px; box-shadow:5px 6px 0 var(--gold-2); color:var(--ink); text-decoration:none; transition:transform .15s, box-shadow .15s}
+.plat:hover{transform:translate(-1px,-2px); box-shadow:7px 8px 0 var(--gold-2)}
+.plat i{width:46px; height:50px; flex:none; display:grid; place-items:center; background:var(--gold); clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.plat i svg{width:22px; height:22px}
+.plat b{display:block; font:800 21px/1.1 var(--f-display); letter-spacing:-.01em}
+.plat span{display:block; font-size:13.5px; color:var(--ink-3); margin-top:2px}
+.plat.soon{border-style:dashed; border-color:#9C93C9; box-shadow:none; background:rgba(255,255,255,.65)}
+.plat.soon i{background:#DCD7F2}
+.qr-col{display:grid; gap:14px; align-content:start}
+.qr-card{background:#fff; border:1px solid var(--line-2); border-radius:22px; padding:20px; display:grid; grid-template-columns:164px minmax(0,1fr); gap:20px; align-items:center; box-shadow:0 18px 40px rgba(120,70,0,.10)}
+.qr-card img{width:164px; height:164px; border-radius:12px; border:1px solid var(--line)}
+.qr-card b{display:block; font:800 20px/1.15 var(--f-display); margin-bottom:6px}
+.qr-card p{margin:0; color:var(--ink-2); font-size:14.5px}
+.dl-steps.two{margin:0; grid-template-columns:repeat(2,minmax(0,1fr))}
+.soon-card{display:grid; grid-template-columns:150px minmax(0,1fr); gap:28px; align-items:center; background:rgba(255,255,255,.8); border:2px dashed #9C93C9; border-radius:24px; padding:26px clamp(18px,3vw,36px)}
+.soon-card .spr{position:relative; height:170px}
+.soon-card .lede{margin:12px 0 16px}
+.soon-badge{display:inline-block; font:700 12px/1 var(--f-mono); letter-spacing:.12em; text-transform:uppercase; color:#5B4FC4; background:#E4E0F7; padding:8px 12px; border-radius:999px}
+.dl-roof{padding-block:clamp(40px,6vw,70px) calc(clamp(32px,5vw,56px) + env(safe-area-inset-bottom,0px))}
+.dl-roof h2{font-size:var(--s-3)}
+@media (max-width:900px){ .plats, .plat-band{grid-template-columns:1fr} }
+@media (max-width:640px){ .qr-card, .soon-card{grid-template-columns:1fr; justify-items:center; text-align:center} .dl-steps.two{grid-template-columns:1fr} .soon-card .spr{width:140px} }
+
+.spr{background-position:center;background-size:contain;background-repeat:no-repeat}
+
+.dl-hero{padding:clamp(146px,12vw,195px) 0 88px;background:#89cfff url(../img/skyline.webp) center bottom/100% 100% no-repeat;text-align:center}
+.dl-hero .eyebrow{justify-content:center;color:#10385b}
+.dl-hero .lede{margin-inline:auto;max-width:46ch;color:var(--ink);font-weight:550}
+.downloads .plat{text-align:left;color:var(--ink);border:0;border-radius:20px;box-shadow:0 5px 0 #174e8061,0 8px 18px #214b6b26}
+.downloads .plat i{color:var(--ink);background:var(--gold)}
+.downloads .plat:hover{background:#fff3c3}
+.downloads .plat.soon{background:#f6f9ff}
+#android{background:#ddf4ff}
+@media(max-width:900px){
+ .dl-hero{background-size:155% 100%}
+ .plats{max-width:490px;margin-inline:auto}
+}
+#windows,#ios{background:var(--night)}
+.dl-card,.qr-card,.shots,.soon-card{border:1px solid var(--line);box-shadow:0 12px 36px #11253c0c}
+.soon-card{background:#fff}
+.dl-steps i,.shot-tabs button[aria-selected=true]{background:var(--gold)}
+.access{padding-bottom:60px}
+.dl-top h3,.plat b,.qr-card b{font-weight:580}
+.dl-top .spr{width:80px;filter:none}
+.smart h4 svg,.dl-card .btn svg{flex-shrink:0}
+@media(max-width:580px){
+  .downloads .dl-btn{font-size:15px;padding:16px 10px}
+  .dl-top{gap:8px}
+  .dl-top .spr{width:64px;height:88px}
+  .dl-card{padding:18px}
+  .dl-steps.two{grid-template-columns:1fr}
+}

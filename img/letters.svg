@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1000 275" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="porcelain" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".56" stop-color="#fffdf7"/><stop offset="1" stop-color="#eaf4ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".25" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".55" stop-color="#cbe6ff"/><stop offset="1" stop-color="#96c1f5"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#3666af"/><stop offset=".18" stop-color="#224b96"/>
+      <stop offset=".33" stop-color="#326dbe"/><stop offset=".69" stop-color="#2856a7"/>
+      <stop offset=".89" stop-color="#4a91df"/><stop offset="1" stop-color="#1c4b98"/>
+    </linearGradient>
+    <g id="type" stroke-linejoin="round" fill-rule="evenodd">
+      <path transform="rotate(-6 148 141)" d="M36 236Q19 236 21 215L33 54Q34 37 51 37H93Q107 37 116 54L152 121L188 54Q195 37 211 37H252Q268 37 270 54L281 215Q283 236 264 236H232Q214 236 213 218L209 143L182 194Q176 206 162 206H142Q128 206 122 194L94 143L89 218Q88 236 71 236Z"/>
+      <path transform="rotate(3 628 126)" d="M559 27H708Q725 27 725 44V142Q725 232 628 232Q552 232 537 170Q534 155 551 151L584 142Q597 138 603 153Q611 170 629 170Q655 170 655 139V86H559Q543 86 543 69V44Q543 27 559 27Z"/>
+      <path transform="rotate(8 858 138)" d="M862 32C1014 32 1014 244 862 244S710 32 862 32ZM862 94C809 94 809 182 862 182S915 94 862 94Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#type" transform="translate(1 19)" stroke="#163e81" stroke-width="9" fill="#163e81"/>
+  <g fill="url(#blue)" stroke="url(#blue)" stroke-width="6">
+    <use xlink:href="#type" y="17"/><use xlink:href="#type" y="13"/>
+    <use xlink:href="#type" y="9"/><use xlink:href="#type" y="5"/>
+  </g>
+  <use xlink:href="#type" y="3" fill="url(#porcelain)" stroke="url(#edge)" stroke-width="8"/>
+  <use xlink:href="#type" fill="url(#porcelain)" stroke="#fff" stroke-width="3"/>
+</svg>
